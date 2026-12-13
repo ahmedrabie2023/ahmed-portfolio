@@ -13,14 +13,14 @@ Every project starts from a raw table, answers a fixed list of business question
 
 | Project | Tool | Dataset | The question it answers |
 | --- | --- | --- | --- |
-| [Order and profit analysis](data-analysis/excel-order-sales/) | Excel | 3,678 retail orders, 2019-2020 | Where does profit come from, by year, product and month, and what do discounts cost? |
-| [Sales performance dashboard](data-analysis/excel-sales-orders/) | Excel, Power Query | 3,472 orders across 1,000 customers and 387 products | Which markets, payment methods and products drive revenue, and where do orders fail to complete? |
-| [Customer order dashboard](data-analysis/excel-customer-order/) | Excel, Power Query, Power Pivot | 60,398 sales order lines, 2010-2014 | How do sales, cost and profit break down by year, month, state, shipping method and sales rep? |
-| [Car sales dashboard](data-analysis/powerbi-car-sales/) | Power BI | Car sales records with dealer, model and date dimensions | Year-to-date sales, average price and units sold, with year-over-year movement and dealer drill-through |
-| [Patient waiting list](data-analysis/powerbi-healthcare-waiting-list/) | Power BI | Public hospital waiting list extract, 2018-2021 | How long are patients waiting, by specialty, case type, age profile and time band? |
-| [NYC Airbnb 2019](data-analysis/tableau-airbnb-nyc/) | Tableau | New York City Airbnb listings, 2019 | How do price, room type and location interact across the five boroughs? |
+| [Order and profit analysis](https://github.com/ahmedrabie2023/excel_order_profit_analysis) | Excel | 3,678 retail orders, 2019-2020 | Where does profit come from, by year, product and month, and what do discounts cost? |
+| [Sales performance dashboard](https://github.com/ahmedrabie2023/excel_sales_performance_dashboard) | Excel, Power Query | 3,472 orders across 1,000 customers and 387 products | Which markets, payment methods and products drive revenue, and where do orders fail to complete? |
+| [Customer order dashboard](https://github.com/ahmedrabie2023/excel_customer_order_dashboard) | Excel, Power Query, Power Pivot | 60,398 sales order lines, 2010-2014 | How do sales, cost and profit break down by year, month, state, shipping method and sales rep? |
+| [Car sales dashboard](https://github.com/ahmedrabie2023/powerbi_car_sales_dashboard) | Power BI | Car sales records with dealer, model and date dimensions | Year-to-date sales, average price and units sold, with year-over-year movement and dealer drill-through |
+| [Patient waiting list](https://github.com/ahmedrabie2023/powerbi_patient_waiting_list) | Power BI | Public hospital waiting list extract, 2018-2021 | How long are patients waiting, by specialty, case type, age profile and time band? |
+| [NYC Airbnb 2019](https://github.com/ahmedrabie2023/tableau_airbnb_nyc_dashboard) | Tableau | New York City Airbnb listings, 2019 | How do price, room type and location interact across the five boroughs? |
 
-Each folder holds the README for that project plus the workbook it describes. The recorded demo videos for the Excel and Power BI projects are in the shared Drive folder: [data analysis projects](https://drive.google.com/drive/folders/1CKpOKKbvKdLQDUyAKDRcUGqmM4tZlqTO?usp=sharing).
+Each project has its own repository, linked in the table above. A copy of every project folder, with its README and workbook, also stays here in `data-analysis/`. The recorded demo videos for the Excel and Power BI projects are in the shared Drive folder: [data analysis projects](https://drive.google.com/drive/folders/1CKpOKKbvKdLQDUyAKDRcUGqmM4tZlqTO?usp=sharing).
 
 ## Flutter
 
